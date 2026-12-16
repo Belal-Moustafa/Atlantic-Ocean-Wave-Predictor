@@ -157,4 +157,4 @@ If you already have the files, put them in `data/era5_raw/` and `data/cmip6/` wi
 
 ## Authors
 
-Youssef Elsaka, Belal Moustafa, Youssef Elghetany. Supervisor: Prof. Heba S. El-Kilani.
+Youssef Elsaka, Belal Moustafa, Youssef Elghetany.
