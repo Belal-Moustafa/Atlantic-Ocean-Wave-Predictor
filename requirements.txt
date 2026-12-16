@@ -1,0 +1,15 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+xgboost>=2.0
+xarray>=2024.1
+h5netcdf>=1.1
+pyarrow>=15.0
+openpyxl>=3.1
+matplotlib>=3.8
+jupyter
+nbformat
+# downloading (notebook 0 only)
+cdsapi>=0.7
+gcsfs>=2024.2
+zarr>=2.16

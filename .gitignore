@@ -1,0 +1,9 @@
+# data is downloaded by notebook 0, never committed
+data/
+# credentials
+.cdsapirc
+.env
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
